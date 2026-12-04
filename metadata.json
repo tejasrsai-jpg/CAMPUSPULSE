@@ -1,0 +1,6 @@
+{
+  "name": "CampusPulse",
+  "description": "Real-Time Campus Resource Intelligence Platform for tracking live seat occupancy, wait times, and smart facility alternatives across campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

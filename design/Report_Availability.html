@@ -1,0 +1,385 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Availability — CampusPulse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7a5074cd47b00c11===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#2563EB',
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#92400E',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#0F172A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F1F5F9',
+        'light-on-tertiary-container': '#0F172A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEF2F2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#93C5FD',
+        'light-shadow': '#0F172A',
+        'light-scrim': '#0F172A',
+        'dark-primary': '#93C5FD',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#F8FAFC',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#1E293B',
+        'dark-on-tertiary-container': '#F8FAFC',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0B1120',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#131C31',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#9FACBF',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#004AC6',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Persistent Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:flex-col lg:shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant p-4 justify-between">
+      <div class="flex flex-col gap-6">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-2.5 px-2 pt-1">
+          <div class="w-8 h-8 rounded bg-light-primary flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">sensors</span>
+          </div>
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">CampusPulse</span>
+        </a>
+
+        <nav class="flex flex-col gap-1" aria-label="Primary sidebar">
+          <a href="../dashboard/MainDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-body-md transition-colors duration-state-change" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="../explorer/ResourceExplorer.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-body-md transition-colors duration-state-change" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">explore</span>
+            <span>Explore Resources</span>
+          </a>
+          <a href="../report/ReportAvailability.html" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded bg-light-surface-container text-light-primary font-label text-label-lg" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+            <span>Live Reports</span>
+          </a>
+          <a href="../recommendations/SmartRecommendations.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-body-md transition-colors duration-state-change" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+            <span>Smart Recommendations</span>
+          </a>
+          <a href="../analytics/AnalyticsDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-body-md transition-colors duration-state-change" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+            <span>Analytics</span>
+          </a>
+          <a href="../activity/LiveActivity.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-body-md transition-colors duration-state-change" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">history</span>
+            <span>My Activity</span>
+          </a>
+          <a href="../admin/AdminDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-body text-body-md transition-colors duration-state-change" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="border-t border-light-outline-variant pt-4 px-2 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-success"></span>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Live Telemetry</span>
+        </div>
+        <span class="font-mono text-mono-sm text-light-outline" data-design-text-token="mono-sm">v2.4</span>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="flex-1 flex flex-col min-w-0 pb-20 lg:pb-0">
+      <header class="sticky top-0 z-20 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 lg:hidden">
+          <div class="w-8 h-8 rounded bg-light-primary flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">sensors</span>
+          </div>
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">CampusPulse</span>
+        </div>
+
+        <div class="hidden sm:flex flex-1 max-w-md relative items-center">
+          <span class="material-symbols-outlined text-title-md text-light-outline absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search campus resources, labs, or halls..." aria-label="Search campus resources" class="w-full rounded border border-light-outline-variant bg-light-background pl-10 pr-3.5 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">notifications</span>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-light-primary"></span>
+          </button>
+
+          <div class="flex items-center gap-2.5 pl-2 border-l border-light-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md" data-design-text-token="label-md">MC</div>
+            <div class="hidden md:block">
+              <p class="font-label text-label-md text-light-on-surface leading-tight" data-design-text-token="label-md">Maya Chen</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant leading-tight" data-design-text-token="body-sm">CS Junior</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-4 sm:p-6 lg:p-8 max-w-4xl w-full mx-auto flex flex-col gap-6">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Report Resource Availability</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Submit a quick live pulse to help fellow students know what is open right now.</p>
+        </div>
+
+        <form class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-6" onsubmit="event.preventDefault(); document.getElementById(&#39;report-toast&#39;).classList.remove(&#39;hidden&#39;);">
+          <!-- Resource Name -->
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Resource Name</span>
+            <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <option>Central Library — North Quad</option>
+              <option>Computer Lab 01 — Engineering Wing</option>
+              <option>Computer Lab 02 — Media Suite</option>
+              <option>Campus Canteen — Main Commons</option>
+              <option>Study Hall — West Wing</option>
+              <option>Printing Centre — Student Union</option>
+            </select>
+          </label>
+
+          <!-- Availability Status -->
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Availability Status</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="status" value="available" class="sr-only peer">
+                <div class="p-3.5 rounded border border-light-outline-variant peer-checked:border-success peer-checked:bg-success-container flex items-center gap-2.5 transition-colors duration-state-change">
+                  <span class="w-2.5 h-2.5 rounded-full bg-success"></span>
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Available</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Plenty of open seats</p>
+                  </div>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="status" value="moderate" checked class="sr-only peer">
+                <div class="p-3.5 rounded border border-light-outline-variant peer-checked:border-warning peer-checked:bg-warning-container flex items-center gap-2.5 transition-colors duration-state-change">
+                  <span class="w-2.5 h-2.5 rounded-full bg-warning"></span>
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Moderate</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Some spots left</p>
+                  </div>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="status" value="crowded" class="sr-only peer">
+                <div class="p-3.5 rounded border border-light-outline-variant peer-checked:border-light-error peer-checked:bg-light-error-container flex items-center gap-2.5 transition-colors duration-state-change">
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-error"></span>
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Crowded</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Full or waiting line</p>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Occupancy Level & Estimated Wait Time -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Current Occupancy Level</span>
+                <span id="occ-val" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">65%</span>
+              </div>
+              <input type="range" min="0" max="100" value="65" oninput="document.getElementById(&#39;occ-val&#39;).textContent = this.value + &#39;%&#39;" class="w-full accent-light-primary">
+              <div class="flex justify-between font-mono text-mono-sm text-light-outline" data-design-text-token="mono-sm">
+                <span>Empty (0%)</span>
+                <span>Half (50%)</span>
+                <span>Full (100%)</span>
+              </div>
+            </div>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Estimated Waiting Time</span>
+              <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                <option>No wait (Immediate seat)</option>
+                <option>~3–5 minutes</option>
+                <option>~5–10 minutes</option>
+                <option>10–15 minutes</option>
+                <option>15+ minutes</option>
+              </select>
+            </label>
+          </div>
+
+          <!-- Optional Description -->
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Optional Description</span>
+            <textarea rows="3" placeholder="e.g. 2nd floor quiet zone has open desks near the windows; group pods are full." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+          </label>
+
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-light-outline-variant">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Submitted as Maya Chen · Verified Student</span>
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container shadow-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Submit Live Report</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Confirmation Banner -->
+        <div id="report-toast" class="hidden bg-success-container border border-success rounded-md p-4 flex items-center justify-between gap-3" role="status">
+          <div class="flex items-center gap-2.5 text-on-success-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Live availability report published to CampusPulse feed.</span>
+          </div>
+          <a href="../activity/LiveActivity.html" class="font-label text-label-md text-on-success-container underline" data-design-text-token="label-md">View in Feed</a>
+        </div>
+      </main>
+    </div>
+
+    <!-- Compact Mobile Navigation -->
+    <nav class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-2 grid grid-cols-5 gap-1" aria-label="Mobile navigation">
+      <a href="../dashboard/MainDashboard.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Home</span>
+      </a>
+      <a href="../explorer/ResourceExplorer.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">explore</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Explore</span>
+      </a>
+      <a href="../report/ReportAvailability.html" aria-current="page" class="flex flex-col items-center gap-0.5 py-1 text-light-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Report</span>
+      </a>
+      <a href="../recommendations/SmartRecommendations.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Smart</span>
+      </a>
+      <a href="../analytics/AnalyticsDashboard.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Stats</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>
